@@ -6,5 +6,5 @@ import (
 )
 
 func TracksRouter(router *http.ServeMux) {
-	router.HandleFunc("/tracks", controllers.DisplayTrack)
+	router.HandleFunc("/track", controllers.DisplayTrack)
 }

@@ -4,31 +4,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Album</title>
+    <title>Albums Spotify</title>
+    <link rel="stylesheet" href="/static/css/global.css">
+    <link rel="stylesheet" href="/static/css/albums.css">
 </head>
 <body>
-    <h1>Album Spotify</h1>
+    <div class="page-shell">
+        <header class="page-header">
+            <div class="logo">
+                <div class="logo-badge"></div>
+                <div>
+                    <div class="logo-text-main">Sunny Waves</div>
+                    <div style="font-size: 0.7rem; opacity: 0.75;">Marseille x Spotify</div>
+                </div>
+            </div>
+            <nav class="top-nav">
+                <a href="/" class="top-nav-link">Accueil</a>
+                <a href="/albums" class="top-nav-link active">Albums</a>
+                <a href="/podcast" class="top-nav-link">Podcast</a>
+            </nav>
+        </header>
 
-    <section>
-        <h2>{{.Name}}</h2>
-        <p><strong>ID :</strong> {{.ID}}</p>
-        <p><strong>Type :</strong> {{.AlbumType}}</p>
-        <p><strong>Date de sortie :</strong> {{.ReleaseDate}}</p>
-        <p><strong>Nombre de titres :</strong> {{.TotalTracks}}</p>
-    </section>
+        <main class="page-main">
+            <h1>Albums de JUL</h1>
 
-    {{if .Images}}
-        <section>
-            <h3>Pochette</h3>
-            <img src="{{(index .Images 0).URL}}" alt="cover" style="max-width:300px;">
-        </section>
-    {{end}}
+            {{range .Items}}
+            <section class="album-card">
+                <h2>{{.Name}}</h2>
+                <p><strong>Type :</strong> {{.AlbumType}}</p>
+                <p><strong>Date de sortie :</strong> {{.ReleaseDate}}</p>
+                <p><strong>Nombre de titres :</strong> {{.TotalTracks}}</p>
 
-    {{if .Href}}
-        <p><a href="{{.Href}}" target="_blank">Ouvrir cet album sur Spotify</a></p>
-    {{end}}
+                {{if .Images}}
+                <div>
+                    <h3>Pochette</h3>
+                    <img src="{{(index .Images 0).URL}}" alt="cover" class="album-cover">
+                </div>
+                {{end}}
 
-    <p><a href="/">Retour à l'accueil (artiste)</a></p>
+                {{if .Href}}
+                <p><a href="{{.Href}}" target="_blank">Ouvrir cet album sur Spotify</a></p>
+                {{end}}
+            </section>
+            {{end}}
+
+            <p><a href="/">Retour à l'accueil</a></p>
+        </main>
+    </div>
 </body>
 </html>
 {{end}}

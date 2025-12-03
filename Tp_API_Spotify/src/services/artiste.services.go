@@ -9,13 +9,12 @@ import (
 	"time"
 )
 
-func SearchArtisteSrvices() (*models.ArtistModel, int, error) {
+func SearchArtisteSrvices(id string) (*models.ArtistModel, int, error) {
 	clients := http.Client{
 		Timeout: 5 * time.Second,
 	}
-	const artistID = "3IW7ScrzXmPvZhB27hmfgy"
-
-	request, requestErr := http.NewRequest(http.MethodGet, "https://api.spotify.com/v1/artists/"+artistID, nil)
+	url := fmt.Sprintf("https://api.spotify.com/v1/artists/%v", id)
+	request, requestErr := http.NewRequest(http.MethodGet, url, nil)
 	if requestErr != nil {
 		fmt.Printf("Erreur init requete - %s\n", requestErr.Error())
 	}

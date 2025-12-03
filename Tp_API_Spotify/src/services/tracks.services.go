@@ -9,14 +9,14 @@ import (
 	"time"
 )
 
-func SearchTracksSrvices() (*models.Track, int, error) {
+func SearchTracksSrvices(trackID string) (*models.Track, int, error) {
 	client := http.Client{
 		Timeout: 5 * time.Second,
 	}
 
-	const trackID = "2bNtWTLdqUGhLZqWUGPNvK"
+	url := "https://api.spotify.com/v1/tracks/" + trackID
 
-	request, requestErr := http.NewRequest(http.MethodGet, "https://api.spotify.com/v1/tracks/"+trackID, nil)
+	request, requestErr := http.NewRequest(http.MethodGet, url, nil)
 	if requestErr != nil {
 		fmt.Printf("Erreur initialisiation requete - %s\n", requestErr.Error())
 	}

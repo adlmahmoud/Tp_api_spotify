@@ -1,0 +1,60 @@
+{{define "artiste"}}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page d'accueil - Artiste</title>
+    <link rel="stylesheet" href="/static/css/global.css">
+    <link rel="stylesheet" href="/static/css/artiste_page_accuil.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="page-header">
+            <div class="logo">
+                <div class="logo-badge"></div>
+                <div>
+                    <div class="logo-text-main">Sunny Waves</div>
+                    <div style="font-size: 0.7rem; opacity: 0.75;">Marseille x Spotify</div>
+                </div>
+            </div>
+            <nav class="top-nav">
+                <a href="/" class="top-nav-link">Accueil</a>
+                <a href="/albums" class="top-nav-link">Albums</a>
+                <a href="/podcast" class="top-nav-link">Podcast</a>
+            </nav>
+        </header>
+
+        <main class="page-main">
+            <h1>Artiste Spotify</h1>
+
+            <h2>{{.Name}}</h2>
+            <p><strong>Popularité :</strong> {{.Popularity}}</p>
+
+            {{if .Genres}}
+                <h3>Genres</h3>
+                <ul>
+                {{range .Genres}}
+                    <li>{{.}}</li>
+                {{end}}
+                </ul>
+            {{end}}
+
+            {{if .Images}}
+                <h3>Image</h3>
+                <img src="{{(index .Images 0).URL}}" alt="artiste" class="artist-image" />
+            {{end}}
+
+            <nav>
+                <ul>
+                    <li><a href="/albums">Voir l'album de jul</a></li>
+                    <li><a href="/podcast">Voir le podcast de Hugo Décrypte</a></li>
+                    <li><a href="/track?id=2bNtWTLdqUGhLZqWUGPNvK">Voir la musique je la connais de sch</a></li>
+                    <li><a href="/track?id=0goer5e8B6SJaTV2B51k6f">Voir la musique La bandite de sch</a></li>
+                </ul>
+            </nav>
+        </main>
+    </div>
+</body>
+</html>
+{{end}}

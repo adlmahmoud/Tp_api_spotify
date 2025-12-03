@@ -9,16 +9,16 @@ import (
 	"time"
 )
 
-func SearchAlbumsSrvices() (*models.AlbumModel, int, error) {
+func SearchAlbumsSrvices(id_albums_jul string) (*models.AlbumsResponse, int, error) {
 	client := http.Client{
 		Timeout: 5 * time.Second,
 	}
-	const albumID = "4YuyQlJ6qQ3yBJgkj4RmvA"
-
-	request, requestErr := http.NewRequest(http.MethodGet, "https://api.spotify.com/v1/albums/"+albumID, nil)
+	url := "https://api.spotify.com/v1/artists/" + id_albums_jul + "/albums"
+	request, requestErr := http.NewRequest(http.MethodGet, url, nil)
 	if requestErr != nil {
 		fmt.Printf("Erreur initialisiation requete - %s\n", requestErr.Error())
 	}
+	// token avec la fonction os
 	token := os.Getenv("SPOTIFY_TOKEN")
 	if token != "" {
 		request.Header.Set("Authorization", "Bearer "+token)
@@ -33,7 +33,7 @@ func SearchAlbumsSrvices() (*models.AlbumModel, int, error) {
 		fmt.Printf("Erreur init requete - %d, status %s\n", response.StatusCode, response.Status)
 	}
 
-	var album models.AlbumModel
+	var album models.AlbumsResponse
 	decoderErr := json.NewDecoder(response.Body).Decode(&album)
 	if decoderErr != nil {
 		fmt.Printf("Erreur decodage JSON - %s\n", decoderErr.Error())

@@ -1,5 +1,12 @@
 package models
 
+type AlbumsResponse struct {
+	Items  []AlbumModel `json:"items"`
+	Total  int          `json:"total"`
+	Limit  int          `json:"limit"`
+	Offset int          `json:"offset"`
+}
+
 type AlbumModel struct {
 	ID          string  `json:"id"`
 	Name        string  `json:"name"`

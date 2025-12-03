@@ -7,4 +7,5 @@ import (
 
 func AlbumsRouter(router *http.ServeMux) {
 	router.HandleFunc("/albums", controllers.DisplayListAlbums)
+
 }
