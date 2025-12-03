@@ -1,0 +1,28 @@
+{{define "podcast"}}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Podcast</title>
+</head>
+<body>
+    <h1>Podcast Spotify</h1>
+
+    <h2>{{.Name}}</h2>
+    <p><strong>ID :</strong> {{.ID}}</p>
+    <p><strong>Éditeur :</strong> {{.Publisher}}</p>
+    <p><strong>Nombre d'épisodes :</strong> {{.TotalEpisodes}}</p>
+
+    <h3>Description</h3>
+    <p>{{.Description}}</p>
+
+    {{if .Images}}
+        <h3>Image</h3>
+        <img src="{{(index .Images 0).URL}}" alt="podcast" style="max-width:300px;" />
+    {{end}}
+
+    <p><a href="/">Retour à l'accueil (artiste)</a></p>
+</body>
+</html>
+{{end}}

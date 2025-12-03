@@ -1,0 +1,41 @@
+{{define "tracks"}}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track</title>
+</head>
+<body>
+    <h1>Titre Spotify</h1>
+
+    <h2>{{.Name}}</h2>
+    <p><strong>ID :</strong> {{.ID}}</p>
+    <p><strong>Durée (ms) :</strong> {{.DurationMs}}</p>
+    <p><strong>Popularité :</strong> {{.Popularity}}</p>
+    <p><strong>Numéro de piste :</strong> {{.TrackNumber}}</p>
+    <p><strong>Numéro de disque :</strong> {{.DiscNumber}}</p>
+
+    {{if .PreviewURL}}
+        <p><a href="{{.PreviewURL}}">Pré-écoute</a></p>
+    {{end}}
+
+    {{if .Artists}}
+        <h3>Artistes</h3>
+        <ul>
+        {{range .Artists}}
+            <li>{{.Name}}</li>
+        {{end}}
+        </ul>
+    {{end}}
+
+    <h3>Album</h3>
+    <p>{{.Album.Name}}</p>
+    {{if .Album.Images}}
+        <img src="{{(index .Album.Images 0).URL}}" alt="album" style="max-width:300px;" />
+    {{end}}
+
+    <p><a href="/">Retour à l'accueil (artiste)</a></p>
+</body>
+</html>
+{{end}}

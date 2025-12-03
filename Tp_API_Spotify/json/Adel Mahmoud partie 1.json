@@ -1,0 +1,350 @@
+{
+	"info": {
+		"_postman_id": "81e40c3d-c5b4-4246-95a7-1f4d59586460",
+		"name": "Spotify",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48738157",
+		"_collection_link": "https://mahmoud-adel-1001e2ba-8086806.postman.co/workspace/mahmoud-adel-1001e2ba's-Workspa~00a7943b-a7ab-4c70-8c19-82832d5240de/collection/48738157-81e40c3d-c5b4-4246-95a7-1f4d59586460?action=share&source=collection_link&creator=48738157"
+	},
+	"item": [
+		{
+			"name": "JUL",
+			"item": [
+				{
+					"name": "jul Q1",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer BQCUhxM-sCIwtOIYt_OhoMFNB1SG7IxRz7TgabFXfXhbuHc43MWRorGkaL6Q2jSbtc2ChKSPy0T8JQGZv9jtdYwJZO5lvzufQa5rkiI_BrzLHETBZ5AqoKoOv5_M4wgZQOTEWATU3f0",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://api.spotify.com/v1/artists/3IW7ScrzXmPvZhB27hmfgy",
+							"protocol": "https",
+							"host": [
+								"api",
+								"spotify",
+								"com"
+							],
+							"path": [
+								"v1",
+								"artists",
+								"3IW7ScrzXmPvZhB27hmfgy"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Album JUL Q2",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer BQCUhxM-sCIwtOIYt_OhoMFNB1SG7IxRz7TgabFXfXhbuHc43MWRorGkaL6Q2jSbtc2ChKSPy0T8JQGZv9jtdYwJZO5lvzufQa5rkiI_BrzLHETBZ5AqoKoOv5_M4wgZQOTEWATU3f0",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://api.spotify.com/v1/artists/3IW7ScrzXmPvZhB27hmfgy/albums",
+							"protocol": "https",
+							"host": [
+								"api",
+								"spotify",
+								"com"
+							],
+							"path": [
+								"v1",
+								"artists",
+								"3IW7ScrzXmPvZhB27hmfgy",
+								"albums"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Inspi d’ailleurs 5 titres Q3",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer BQCUhxM-sCIwtOIYt_OhoMFNB1SG7IxRz7TgabFXfXhbuHc43MWRorGkaL6Q2jSbtc2ChKSPy0T8JQGZv9jtdYwJZO5lvzufQa5rkiI_BrzLHETBZ5AqoKoOv5_M4wgZQOTEWATU3f0",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://api.spotify.com/v1/albums/4YuyQlJ6qQ3yBJgkj4RmvA?",
+							"protocol": "https",
+							"host": [
+								"api",
+								"spotify",
+								"com"
+							],
+							"path": [
+								"v1",
+								"albums",
+								"4YuyQlJ6qQ3yBJgkj4RmvA"
+							],
+							"query": [
+								{
+									"key": "",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "La bandite de jul Q4",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer BQCUhxM-sCIwtOIYt_OhoMFNB1SG7IxRz7TgabFXfXhbuHc43MWRorGkaL6Q2jSbtc2ChKSPy0T8JQGZv9jtdYwJZO5lvzufQa5rkiI_BrzLHETBZ5AqoKoOv5_M4wgZQOTEWATU3f0",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://api.spotify.com/v1/albums/2GLuHlc49dJKY8yzxUZb8p/tracks?limit=1",
+							"protocol": "https",
+							"host": [
+								"api",
+								"spotify",
+								"com"
+							],
+							"path": [
+								"v1",
+								"albums",
+								"2GLuHlc49dJKY8yzxUZb8p",
+								"tracks"
+							],
+							"query": [
+								{
+									"key": "limit",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "SCH",
+			"item": [
+				{
+					"name": "musiques populaire Q5",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer BQCUhxM-sCIwtOIYt_OhoMFNB1SG7IxRz7TgabFXfXhbuHc43MWRorGkaL6Q2jSbtc2ChKSPy0T8JQGZv9jtdYwJZO5lvzufQa5rkiI_BrzLHETBZ5AqoKoOv5_M4wgZQOTEWATU3f0",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://api.spotify.com/v1/artists/2kXKa3aAFngGz2P4GjG5w2/top-tracks",
+							"protocol": "https",
+							"host": [
+								"api",
+								"spotify",
+								"com"
+							],
+							"path": [
+								"v1",
+								"artists",
+								"2kXKa3aAFngGz2P4GjG5w2",
+								"top-tracks"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Je la connais Q6",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer BQCUhxM-sCIwtOIYt_OhoMFNB1SG7IxRz7TgabFXfXhbuHc43MWRorGkaL6Q2jSbtc2ChKSPy0T8JQGZv9jtdYwJZO5lvzufQa5rkiI_BrzLHETBZ5AqoKoOv5_M4wgZQOTEWATU3f0",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://api.spotify.com/v1/tracks/2bNtWTLdqUGhLZqWUGPNvK",
+							"protocol": "https",
+							"host": [
+								"api",
+								"spotify",
+								"com"
+							],
+							"path": [
+								"v1",
+								"tracks",
+								"2bNtWTLdqUGhLZqWUGPNvK"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Hugo decripte",
+			"item": [
+				{
+					"name": "Podcast Q7",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer BQCUhxM-sCIwtOIYt_OhoMFNB1SG7IxRz7TgabFXfXhbuHc43MWRorGkaL6Q2jSbtc2ChKSPy0T8JQGZv9jtdYwJZO5lvzufQa5rkiI_BrzLHETBZ5AqoKoOv5_M4wgZQOTEWATU3f0",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://api.spotify.com/v1/shows/6y1PloEyNsCNJH9vHias4T",
+							"protocol": "https",
+							"host": [
+								"api",
+								"spotify",
+								"com"
+							],
+							"path": [
+								"v1",
+								"shows",
+								"6y1PloEyNsCNJH9vHias4T"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "3_der_epsd du_podcast Q8",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer BQCUhxM-sCIwtOIYt_OhoMFNB1SG7IxRz7TgabFXfXhbuHc43MWRorGkaL6Q2jSbtc2ChKSPy0T8JQGZv9jtdYwJZO5lvzufQa5rkiI_BrzLHETBZ5AqoKoOv5_M4wgZQOTEWATU3f0",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://api.spotify.com/v1/shows/6y1PloEyNsCNJH9vHias4T/episodes?limit=3",
+							"protocol": "https",
+							"host": [
+								"api",
+								"spotify",
+								"com"
+							],
+							"path": [
+								"v1",
+								"shows",
+								"6y1PloEyNsCNJH9vHias4T",
+								"episodes"
+							],
+							"query": [
+								{
+									"key": "limit",
+									"value": "3"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deuxième épisode Q9",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer BQCUhxM-sCIwtOIYt_OhoMFNB1SG7IxRz7TgabFXfXhbuHc43MWRorGkaL6Q2jSbtc2ChKSPy0T8JQGZv9jtdYwJZO5lvzufQa5rkiI_BrzLHETBZ5AqoKoOv5_M4wgZQOTEWATU3f0",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "https://api.spotify.com/v1/shows/6y1PloEyNsCNJH9vHias4T/episodes?limit=1&offset=1",
+							"protocol": "https",
+							"host": [
+								"api",
+								"spotify",
+								"com"
+							],
+							"path": [
+								"v1",
+								"shows",
+								"6y1PloEyNsCNJH9vHias4T",
+								"episodes"
+							],
+							"query": [
+								{
+									"key": "limit",
+									"value": "1"
+								},
+								{
+									"key": "offset",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "token",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/x-www-form-urlencoded",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "grant_type=client_credentials&client_id=cfceb4efdb7049d4b38740556119d660&client_secret=e0df90170d264b7e97fc08700fe92086",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://accounts.spotify.com/api/token",
+					"protocol": "https",
+					"host": [
+						"accounts",
+						"spotify",
+						"com"
+					],
+					"path": [
+						"api",
+						"token"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

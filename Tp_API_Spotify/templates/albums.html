@@ -1,0 +1,34 @@
+{{define "albums"}}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Album</title>
+</head>
+<body>
+    <h1>Album Spotify</h1>
+
+    <section>
+        <h2>{{.Name}}</h2>
+        <p><strong>ID :</strong> {{.ID}}</p>
+        <p><strong>Type :</strong> {{.AlbumType}}</p>
+        <p><strong>Date de sortie :</strong> {{.ReleaseDate}}</p>
+        <p><strong>Nombre de titres :</strong> {{.TotalTracks}}</p>
+    </section>
+
+    {{if .Images}}
+        <section>
+            <h3>Pochette</h3>
+            <img src="{{(index .Images 0).URL}}" alt="cover" style="max-width:300px;">
+        </section>
+    {{end}}
+
+    {{if .Href}}
+        <p><a href="{{.Href}}" target="_blank">Ouvrir cet album sur Spotify</a></p>
+    {{end}}
+
+    <p><a href="/">Retour à l'accueil (artiste)</a></p>
+</body>
+</html>
+{{end}}
